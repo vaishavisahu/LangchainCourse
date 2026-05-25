@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Virtual environments
+.myenv/
+.venv/
+
+# Local vector DB (recreated by notebooks)
+Chroma_db/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Editor
+.vscode/
